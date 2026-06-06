@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.log
+*.xlsx
+Logs_*/
+.DS_Store
+.vscode/
+# Local/generated data
+output/
+reports/
+generated/
+runs/
+*.csv
+*.xlsm
+~$*.xlsx
+# Secrets / local config
+.env.*
+!.env.example
+# OS / IDE
+Thumbs.db
+.idea/
